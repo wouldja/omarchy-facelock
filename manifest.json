@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.wouldja.facelock",
+  "name": "Face unlock",
+  "version": "1.0.0",
+  "author": "Brian Ehlers",
+  "license": "MIT",
+  "description": "Enroll a local account in facelock, or add another face for different eyewear",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Face unlock",
+    "description": "Enroll a user or add another face",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
