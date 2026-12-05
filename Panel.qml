@@ -4,6 +4,7 @@ import Quickshell
 import Quickshell.Io
 import qs.Ui
 import qs.Commons
+import qs.Commons as Commons
 import "Model.js" as Model
 
 Panel {
@@ -25,8 +26,10 @@ Panel {
   property bool cursorActive: false
   property int requestSerial: 0
 
-  readonly property color ink: bar ? bar.foreground : Color.foreground
+  readonly property color ink: bar ? bar.foreground : Commons.Color.foreground
   readonly property string fontFamily: bar ? bar.fontFamily : Style.font.family
+  implicitWidth: button.implicitWidth
+  implicitHeight: button.implicitHeight
   readonly property string enrollmentLine: Model.enrollmentText(selectedUser, enrollment)
   readonly property string addText: actionKind === "enroll" ? "Capturing\u2026" : Model.addButtonText(enrollment)
   readonly property bool busy: actionKind !== ""
